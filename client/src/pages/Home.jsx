@@ -304,7 +304,7 @@ export default function Home() {
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-xs font-semibold tracking-wide text-slate-600">
               <MapPin size={14} className="text-slate-900" />
-              Venn Tech Community • Hargeisa, Somaliland
+              Venn Tech Community •
             </span>
 
             <h1 className="mt-7 max-w-2xl text-4xl font-bold leading-tight tracking-tight text-slate-900 sm:text-5xl md:text-6xl">
@@ -822,7 +822,7 @@ export default function Home() {
             <div className="lg:col-span-2">
               <div className="flex items-center gap-3">
                 <img
-                  src="client/public/OfficialLogo.jpeg"
+                  src="/OfficialLogo.jpeg"
                   alt="Venn Tech Community Logo"
                   className="h-12 w-12 object-contain"
                 />
