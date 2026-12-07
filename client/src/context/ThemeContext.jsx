@@ -8,7 +8,7 @@ export function ThemeProvider({ children }) {
   const [theme, setThemeState] = useState("light");
 
   useEffect(() => {
-    const savedTheme = localStorage.getItem("theme") || "dark-blue";
+    const savedTheme = localStorage.getItem("theme") || "light";
     applyTheme(savedTheme);
   }, []);
 
