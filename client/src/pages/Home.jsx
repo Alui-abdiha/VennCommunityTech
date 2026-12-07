@@ -253,15 +253,15 @@ const features = [
 
 const teamMembers = [
   {
-    name: "Abdirahman Ali",
-    role: "Transitional Director",
+    name: "Ali",
+    role: "Director",
   },
   {
-    name: "Marwaan Khaliil",
+    name: "Marwaan",
     role: "Transitional Deputy Director",
   },
   {
-    name: "Hamse Mohamed",
+    name: "Hamse",
     role: "Transitional Deputy Director",
   },
 ];
