@@ -5,7 +5,7 @@ const ThemeContext = createContext();
 const themes = ["light", "dark-blue", "dark-purple"];
 
 export function ThemeProvider({ children }) {
-  const [theme, setThemeState] = useState("dark-blue");
+  const [theme, setThemeState] = useState("light");
 
   useEffect(() => {
     const savedTheme = localStorage.getItem("theme") || "dark-blue";
