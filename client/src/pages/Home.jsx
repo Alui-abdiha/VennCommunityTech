@@ -822,7 +822,7 @@ export default function Home() {
             <div className="lg:col-span-2">
               <div className="flex items-center gap-3">
                 <img
-                  src="/eee.svg"
+                  src="client/public/OfficialLogo.jpeg"
                   alt="Venn Tech Community Logo"
                   className="h-12 w-12 object-contain"
                 />
@@ -845,15 +845,15 @@ export default function Home() {
               <div className="mt-5 space-y-2.5 text-sm text-slate-600">
                 <div className="flex items-center gap-2.5">
                   <MapPin size={16} className="shrink-0 text-slate-900" />
-                  <span>Hargeisa, Maroodi Jeex, Somaliland</span>
+                  <span>Jig-jigayar, Hargeisa, Somaliland</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Mail size={16} className="shrink-0 text-slate-900" />
                   <a
-                    href="mailto:info@venntech.org"
+                    href="mailto:venntech7@gmail.com"
                     className="transition hover:text-slate-900"
                   >
-                    info@venntech.org
+                    venntech7@gmail.com
                   </a>
                 </div>
                 <div className="flex items-center gap-2.5">
