@@ -253,15 +253,15 @@ const features = [
 
 const teamMembers = [
   {
-    name: "Ali",
+    name: "",
     role: "Director",
   },
   {
-    name: "Marwaan",
+    name: "",
     role: "Transitional Deputy Director",
   },
   {
-    name: "Hamse",
+    name: "",
     role: "Transitional Deputy Director",
   },
 ];
